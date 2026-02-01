@@ -1,0 +1,22 @@
+{
+    "mockedChart1": {
+        "labels": ["Mon", "Tue", "Wed", "Thu", "Fri"],
+        "values": [500, 700, 600, 800, 750]
+    },
+    "mockedChart2": {
+        "labels": ["Mon", "Tue", "Wed", "Thu", "Fri"],
+        "values": [300, 400, 350, 450, 500]
+    },
+    "mockedChart3": {
+        "labels": ["Mon", "Tue", "Wed", "Thu", "Fri"],
+        "values": [1500, 2000, 1800, 2200]
+    },
+    "mockedChart4": {
+        "labels": ["Mon", "Tue", "Wed", "Thu", "Fri"],
+        "values": [10000, 12000, 11000, 13000, 12500]
+    },
+    "mockedChart5": {
+        "labels": ["Mon", "Tue", "Wed", "Thu", "Fri"],
+        "values": [400, 600, 500, 700, 189]
+    }
+}
